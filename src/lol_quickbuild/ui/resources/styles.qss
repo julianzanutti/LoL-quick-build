@@ -1,0 +1,56 @@
+QMainWindow {
+    background-color: transparent;
+}
+
+QFrame#container {
+    background-color: #1e1e1e;
+    border: 1px solid #3a3a3a;
+    border-radius: 10px;
+}
+
+QLabel#championName {
+    color: #e0e0e0;
+    font-family: 'Segoe UI', 'Microsoft YaHei', sans-serif;
+    font-size: 16px;
+    font-weight: 500;
+    background-color: transparent;
+}
+
+QPushButton#linkButton {
+    background-color: #4a90e2;
+    color: #ffffff;
+    border: none;
+    border-radius: 6px;
+    padding: 10px 20px;
+    font-family: 'Segoe UI', 'Microsoft YaHei', sans-serif;
+    font-weight: 600;
+    font-size: 14px;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+QPushButton#linkButton:hover {
+    background-color: #5a9df2;
+}
+
+QPushButton#linkButton:pressed {
+    background-color: #3a80d2;
+}
+
+QPushButton#linkButton:disabled {
+    background-color: #3a3a3a;
+    color: #6a6a6a;
+}
+
+QLabel#statusIndicator {
+    background-color: #ef4444;
+    border-radius: 6px;
+    border: 1px solid #333;
+}
+
+QLabel#tutorialLabel {
+    color: #aaaaaa;
+    font-family: 'Segoe UI', 'Microsoft YaHei', sans-serif;
+    font-size: 12px;
+    background-color: transparent;
+}
